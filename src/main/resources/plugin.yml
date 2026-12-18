@@ -1,0 +1,17 @@
+name: HollowImmortal
+version: 1.0.0
+main: me.hollowimmortal.HollowImmortal
+api-version: '1.21'
+description: Oyuncuyu yarım kalpte tutan ölümsüzlük pluginı.
+authors: [Hollow]
+
+commands:
+  immortal:
+    description: Bir oyuncuyu ölümsüz yapar / ölümsüzlüğünü kaldırır.
+    usage: /immortal <oyuncu_adı>
+    permission: hollowimmortal.use
+
+permissions:
+  hollowimmortal.use:
+    description: /immortal komutunu kullanma izni
+    default: op

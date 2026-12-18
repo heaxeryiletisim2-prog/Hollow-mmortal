@@ -1,0 +1,20 @@
+# Hollow Immortal ayarları
+
+# Yarım kalpte verilen Yenilenme efekti
+regeneration:
+  duration-seconds: 3
+  amplifier: 0   # 0 = Yenilenme I
+
+# Totem patlayınca vanilla totem efektleri (Yenilenme II 45sn, Emilim II 5sn, Ateş Direnci 40sn)
+totem:
+  vanilla-effects: true
+
+messages:
+  prefix: "&8[&5Hollow Immortal&8] &r"
+  usage: "&cKullanım: /immortal <oyuncu_adı>"
+  player-not-found: "&cOyuncu bulunamadı veya çevrimdışı."
+  no-permission: "&cBu komutu kullanma iznin yok."
+  enabled: "&a%player% artık ölümsüz! &7(en az yarım kalp kalır)"
+  disabled: "&e%player% artık ölümsüz değil."
+  you-enabled: "&aArtık ölümsüzsün! &7(en az yarım kalp kalırsın)"
+  you-disabled: "&eÖlümsüzlüğün kaldırıldı."
